@@ -1,0 +1,6 @@
+PassengerAppType node
+PassengerStartupFile app.cjs
+PassengerAppRoot /home/USER/public_html/server
+PassengerNodejs /usr/bin/node
+PassengerResolveSymlinksInDocumentRoot on
+Options -MultiViews

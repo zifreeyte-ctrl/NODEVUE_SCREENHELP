@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+server/public/client/assets/
+server/public/client/index.html
+server/public/uploads/*
+!server/public/uploads/.gitkeep
